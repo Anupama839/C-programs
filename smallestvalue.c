@@ -9,7 +9,7 @@ int main()
         scanf("%d",&a[i]);
     }
     minimum=smallest(a, n);
-    printf("Smallest element is  %d\n",minimum);
+    printf("Smallest element is %d\n",minimum);
     return 0;
 }
 int smallest(int arr[],int n)

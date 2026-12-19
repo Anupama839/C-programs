@@ -2,14 +2,16 @@
 int main ()
 {
     int n, a=0,b=1,c;
-    printf("enter the number of terms:");
+    printf("Enter the number of terms:");
      scanf("%d",&n);
+     printf("Fibonacci Sequence:");
  for(int i=0;i<n;i++)   
  {
-    printf("%d",a);
+    printf(" %d",a);
      c=a+b;
      a=b;
      b=c;
  }
+
     return 0;
 }

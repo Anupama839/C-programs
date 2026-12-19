@@ -21,7 +21,7 @@ int main()
         }
     }
 
-        printf("Even numbers in array is%d\n",even);
-        printf("Odd numbers in the array is %d\n",odd);
+        printf("Total Even numbers in array is%d\n",even);
+        printf("Total Odd numbers in the array is %d\n",odd);
         return 0;
      }

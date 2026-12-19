@@ -13,7 +13,7 @@ void main()
     printf("Enter id:");
     scanf("%d",&e1.a);
     printf("Enter salary:");
-    scanf("%f",e1.b);
+    scanf("%f",&e1.b);
 printf("Name:%s\n",e1.c);
 printf("ID:%d\n",e1.a);
 printf("Salary:%f\n",e1.b);

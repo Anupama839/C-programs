@@ -2,6 +2,9 @@
 #define Square(x) ((x)*(x))
 int main()
 {
-    printf("square of 6:%d\n",Square(6));
+    int x;
+    printf("Enter a number:");
+    scanf("%d",&x);
+    printf("Square of the number: %d\n",Square(x));
     return 0;
 }

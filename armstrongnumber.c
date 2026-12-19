@@ -11,8 +11,8 @@ while (n!=0)
 n=n/10;
 }
 if(sum==original)
-printf("armstrong number");
+printf("Armstrong number");
 else
-printf("not");
+printf("Not an Armstrong Number");
 return 0;
 }

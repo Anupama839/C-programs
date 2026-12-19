@@ -1,18 +1,20 @@
 #include <stdio.h>
-void circle(float r,float *area,float *perimeter);
+void rectangle(float l,float b,float *area,float *perimeter);
 int main()
 {
-    float r=7,a,per;
+    float l,b,a,per;
     float *p=&a;
   float *q=&per;
-    circle(r,&a,&per);
-    printf("Area is %f:",*p);
-    printf("Perimeter is %f:",*q);
+  printf("Enter length and breadth of the rectangle:");
+  scanf("%f %f", &l, &b);
+    rectangle(l,b,&a,&per);
+    printf("Area is %.2f\n", *p);
+    printf("Perimeter is %.2f\n", *q);
     return 0;
 }
         
-void circle(float r,float *area,float *perimeter)
+void rectangle(float l,float b,float *area,float *perimeter)
 {
-    *area=3.14*r*r;
-    *perimeter=2*3.14*r;
+    *area= l*b;
+    *perimeter=2*(l+b);
 }

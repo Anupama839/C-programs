@@ -19,4 +19,4 @@ printf("------------------\n");
 printf("Empolyee ID:%d\n",e.id);
 printf("Name of the employee:%s\n",e.name);
 printf("Salary of the employee:%f\n",e.salary);
-}S
+}

@@ -2,7 +2,7 @@
 int main ()
 {
     int n, original ,reverse=0,balance;
-    printf("enter a numnber:");
+    printf("Enter a numnber:");
     scanf("%d",&n);
     original=n;
     while(n>0)
@@ -13,11 +13,11 @@ int main ()
     }
 if(reverse==original)
 {
-    printf("the number is a palindrome");
+    printf("The number is a palindrome");
 }
 else
 {
-    printf("the number is not a palindrome");
+    printf("The number is not a palindrome");
 }
     return 0;
 }
